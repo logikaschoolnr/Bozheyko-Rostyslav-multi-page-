@@ -1,0 +1,73 @@
+body{
+    font-family: Arial;
+    margin:0;
+    background:#f5f5f5;
+ background: url("https://img.freepik.com/free-photo/close-up-delicious-coffee-cup_23-2151897256.jpg?semt=ais_hybrid&w=740&q=80");
+}
+
+header{
+    background:#6b3e26;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#3e2723;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:15px;
+    text-decoration:none;
+    font-size:18px;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+.section{
+    padding:30px;
+}
+
+.menu{
+    display:flex;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    width:200px;
+    text-align:center;
+}
+
+button{
+    background:#6b3e26;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#4e2c1d;
+}
+
+footer{
+    background:#3e2723;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+.section{
+    color: white;
+}
+.menu{
+    color: black;
+}
